@@ -36,6 +36,7 @@ Two areas I work with and explore: intelligent agent systems and automated softw
 <div align="center">
   <img src="assets/agentic-workflow.svg" alt="Animated agentic AI design pattern: define request, retrieve knowledge, plan and act, validate with human review, and respond." width="100%"/>
   <img src="assets/delivery-workflow.svg" alt="Animated CI/CD pattern: code, test, build, deploy and monitor." width="100%"/>
+  <img src="assets/azure-devops-pipeline.gif" alt="Animated example Azure DevOps YAML CI/CD pipeline: Azure Repos, azure-pipelines.yml, build, test, artifact, optional approval, Azure deployment and smoke tests." width="100%"/>
 </div>
 
 ## 🛠️ Featured projects
