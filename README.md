@@ -91,6 +91,17 @@ Two areas I work with and explore: intelligent agent systems and automated softw
   <img src="assets/azure-devops-pipeline.gif" alt="Animated example Azure DevOps YAML CI/CD pipeline: Azure Repos, azure-pipelines.yml, build, test, artifact, optional approval, Azure deployment and smoke tests." width="100%"/>
 </div>
 
+## 🧬 Applied engineering lab
+
+<div align="center">
+  <img src="assets/ai-agent-lab.gif" alt="AI Agent Lab: animated multi-agent coordination, research, planning, coding and review." width="100%"/>
+  <img src="assets/ai-models-ecosystem.gif" alt="AI Models Ecosystem: illustrative routing among GPT, Claude, Gemini, Mistral and Llama." width="100%"/>
+  <img src="assets/automation-testing.gif" alt="Automation Testing: animated simulated Playwright sign-in test with navigation, form filling, submission and assertions." width="100%"/>
+  <img src="assets/cloud-infrastructure.gif" alt="Cloud Infrastructure: illustrative Azure reference architecture with App Service, Azure AI Search, Azure OpenAI, Storage and Functions." width="100%"/>
+</div>
+
+<sub>Animated design patterns and demonstrations, not live deployments or test executions.</sub>
+
 <div align="center">
   <p><b>Engineering intelligent systems, one commit at a time.</b></p>
   <a href="https://github.com/FrostAsp?tab=repositories">Explore my repositories</a>
