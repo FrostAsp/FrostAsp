@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="169" viewBox="0 0 1000 169" role="img" aria-label="Delivery workflow design pattern: code, test, build, deploy, monitor">
+  <style>
+    .beam{animation:travel 6s linear infinite}
+    @keyframes travel{0%{transform:translateX(0);opacity:0}5%,95%{opacity:1}100%{transform:translateX(784px);opacity:0}}
+    .dot{animation:node 6s ease-in-out infinite}
+    .s2{animation-delay:1.2s}.s3{animation-delay:2.4s}.s4{animation-delay:3.6s}.s5{animation-delay:4.8s}
+    @keyframes node{0%,18%{fill:#71e0ec;stroke:#b6f4ff}28%,100%{fill:#263a5f;stroke:#526a97}}
+    @media(prefers-reduced-motion:reduce){.beam{display:none}.dot{animation:none}}
+  </style>
+  <rect x="1" y="1" width="998" height="167" rx="14" fill="#0b1224" stroke="#33446a"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="24" y="32" fill="#ad8dff" font-size="14" font-weight="bold" letter-spacing="1.6">CONTINUOUS DELIVERY</text>
+    <text x="976" y="32" fill="#9baed2" font-size="13" text-anchor="end">A CI/CD design pattern</text>
+    <path d="M108 71H892" fill="none" stroke="#33466c" stroke-width="3"/>
+    <path d="M108 71H892" fill="none" stroke="#536fb0" stroke-width="1" stroke-dasharray="5 6"/>
+    <g fill="#263a5f" stroke="#526a97" stroke-width="2">
+      <circle class="dot s1" cx="108" cy="71" r="9"/><circle class="dot s2" cx="304" cy="71" r="9"/><circle class="dot s3" cx="500" cy="71" r="9"/><circle class="dot s4" cx="696" cy="71" r="9"/><circle class="dot s5" cx="892" cy="71" r="9"/>
+    </g>
+    <g class="beam" fill="#c0edff"><circle cx="108" cy="71" r="5"/><circle cx="108" cy="71" r="11" fill="none" stroke="#62d9ef" opacity=".65"/></g>
+    <g text-anchor="middle" font-size="17" font-weight="bold" fill="#f0f4ff">
+      <text x="108" y="106">Code</text><text x="304" y="106">Test</text><text x="500" y="106">Build</text><text x="696" y="106">Deploy</text><text x="892" y="106">Monitor</text>
+    </g>
+    <g text-anchor="middle" font-size="13" fill="#a8b9dc">
+      <text x="108" y="126">Git &amp; .NET</text><text x="304" y="126">Playwright</text><text x="500" y="126">CI/CD</text><text x="696" y="126">Azure</text><text x="892" y="126">Feedback</text>
+    </g>
+  </g>
+</svg>
