@@ -95,8 +95,11 @@ Two areas I work with and explore: intelligent agent systems and automated softw
 
 <div align="center">
   <img src="assets/ai-agent-lab.gif" alt="AI Agent Lab: animated multi-agent coordination, research, planning, coding and review." width="100%"/>
-  <img src="assets/ai-models-ecosystem.gif" alt="AI Models Ecosystem: illustrative routing among GPT, Claude, Gemini, Mistral and Llama." width="100%"/>
-  <img src="assets/automation-testing.gif" alt="Automation Testing: animated simulated Playwright sign-in test with navigation, form filling, submission and assertions." width="100%"/>
+</div>
+
+---
+
+<div align="center">
   <img src="assets/cloud-infrastructure.gif" alt="Cloud Infrastructure: illustrative Azure reference architecture with App Service, Azure AI Search, Azure OpenAI, Storage and Functions." width="100%"/>
 </div>
 
