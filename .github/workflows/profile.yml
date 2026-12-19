@@ -1,0 +1,67 @@
+name: Refresh profile visuals
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile.yml'
+      - 'scripts/update-stats.py'
+  schedule:
+    - cron: '23 5 * * *'
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Update public GitHub metrics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update-stats.py
+      - name: Generate contribution animations
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?palette=github-light&color_snake=#7957d5
+            assets/snake-dark.svg?palette=github-dark&color_snake=#62d9ef
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: profile-visuals
+          path: |
+            assets/github-stats.svg
+            assets/snake.svg
+            assets/snake-dark.svg
+          if-no-files-found: error
+  publish:
+    needs: generate
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: profile-visuals
+          path: assets
+      - name: Publish updated visuals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-stats.svg assets/snake.svg assets/snake-dark.svg
+          if git diff --cached --quiet; then
+            echo "No changes to publish"
+          else
+            git commit -m "chore: refresh profile visuals"
+            git push
+          fi
