@@ -36,17 +36,7 @@ Two areas I work with and explore: intelligent agent systems and automated softw
 <div align="center">
   <img src="assets/agentic-workflow.svg" alt="Animated agentic AI design pattern: define request, retrieve knowledge, plan and act, validate with human review, and respond." width="100%"/>
   <img src="assets/delivery-workflow.svg" alt="Animated CI/CD pattern: code, test, build, deploy and monitor." width="100%"/>
-  <img src="assets/azure-devops-pipeline.gif" alt="Animated example Azure DevOps YAML CI/CD pipeline: Azure Repos, azure-pipelines.yml, build, test, artifact, optional approval, Azure deployment and smoke tests." width="100%"/>
 </div>
-
-## 🛠️ Featured projects
-
-| Project | Description |
-| :--- | :--- |
-| [Inventory System](https://github.com/FrostAsp/SistemaDeInventario) | Web inventory management system with ASP.NET, Web API and SQL. |
-| [Sales System](https://github.com/FrostAsp/Sistema-de-Ventas) | Sales management application using C#, .NET and MySQL. |
-| [Libelula Compiler](https://github.com/FrostAsp/CompiladorLibelula) | Java compiler covering lexical, syntactic and semantic analysis. |
-| [Binary Tree](https://github.com/FrostAsp/Proyecto-Arbol-Binario) | Java implementation of binary tree operations and traversal. |
 
 ## 🎓 Education
 
@@ -93,6 +83,12 @@ Two areas I work with and explore: intelligent agent systems and automated softw
     <img src="assets/snake.svg" alt="Animated contribution graph" width="100%" />
   </picture>
   <sub>Public GitHub activity · refreshed daily via GitHub Actions.</sub>
+</div>
+
+## ☁️ Azure DevOps CI/CD
+
+<div align="center">
+  <img src="assets/azure-devops-pipeline.gif" alt="Animated example Azure DevOps YAML CI/CD pipeline: Azure Repos, azure-pipelines.yml, build, test, artifact, optional approval, Azure deployment and smoke tests." width="100%"/>
 </div>
 
 <div align="center">
