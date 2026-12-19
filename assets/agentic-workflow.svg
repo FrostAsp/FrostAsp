@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="232" viewBox="0 0 1000 232" role="img" aria-label="Illustrative agentic AI workflow: request, retrieve context, plan and call tools, validate, respond">
+  <style>
+    .signal{stroke-dasharray:5 8;animation:flow 1s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-26}}
+    .pulse{animation:glow 5s ease-in-out infinite}
+    .p1{animation-delay:0s}.p2{animation-delay:1s}.p3{animation-delay:2s}.p4{animation-delay:3s}.p5{animation-delay:4s}
+    @keyframes glow{0%,18%{stroke:#60d9ef;stroke-width:2.7}30%,100%{stroke:#34486e;stroke-width:1.1}}
+    @media(prefers-reduced-motion:reduce){.signal,.pulse{animation:none}}
+  </style>
+  <defs>
+    <linearGradient id="grad" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111e36"/><stop offset="1" stop-color="#171b35"/></linearGradient>
+    <marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8z" fill="#62d9ef"/></marker>
+  </defs>
+  <rect x="1" y="1" width="998" height="230" rx="16" fill="#0b1224" stroke="#33446a"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="24" y="32" fill="#77dfea" font-size="14" font-weight="bold" letter-spacing="1.6">AGENTIC AI WORKFLOW</text>
+    <text x="976" y="32" text-anchor="end" fill="#9baed2" font-size="13">A design pattern</text>
+    <g fill="none" stroke="#62d9ef" stroke-width="1.6" marker-end="url(#ar)">
+      <path class="signal" d="M188 121H219"/><path class="signal" d="M385 121H416"/><path class="signal" d="M582 121H613"/><path class="signal" d="M779 121H810"/>
+    </g>
+    <g transform="translate(24 57)">
+      <rect class="pulse p1" width="164" height="129" rx="13" fill="url(#grad)" stroke="#34486e"/>
+      <g transform="translate(68 15)" fill="none" stroke="#76e1ee" stroke-width="2" stroke-linejoin="round"><path d="M1 2h27v19H12l-8 6v-6H1Z"/><path d="M6 8h17M6 14h11"/></g>
+      <text x="82" y="67" text-anchor="middle" font-size="17" font-weight="bold" fill="#f0f4ff">Request</text>
+      <text x="82" y="91" text-anchor="middle" font-size="13" fill="#a8b9dc">Define the goal</text>
+      <text x="82" y="108" text-anchor="middle" font-size="13" fill="#a8b9dc">and constraints</text>
+    </g>
+    <g transform="translate(221 57)">
+      <rect class="pulse p2" width="164" height="129" rx="13" fill="url(#grad)" stroke="#34486e"/>
+      <g transform="translate(67 16)" stroke="#76e1ee" stroke-width="2" fill="none"><ellipse cx="15" cy="4" rx="13" ry="5"/><path d="M2 4v19c0 7 26 7 26 0V4M2 13c0 7 26 7 26 0"/></g>
+      <text x="82" y="67" text-anchor="middle" font-size="17" font-weight="bold" fill="#f0f4ff">Retrieve</text>
+      <text x="82" y="91" text-anchor="middle" font-size="13" fill="#a8b9dc">RAG and trusted</text>
+      <text x="82" y="108" text-anchor="middle" font-size="13" fill="#a8b9dc">knowledge sources</text>
+    </g>
+    <g transform="translate(418 57)">
+      <rect class="pulse p3" width="164" height="129" rx="13" fill="url(#grad)" stroke="#34486e"/>
+      <g transform="translate(67 16)" stroke="#ad8dff" stroke-width="2" fill="none"><circle cx="15" cy="13" r="6"/><circle cx="2" cy="2" r="3"/><circle cx="28" cy="2" r="3"/><circle cx="2" cy="26" r="3"/><circle cx="28" cy="26" r="3"/><path d="M5 4l6 6M25 4l-6 6M5 24l6-7M25 24l-6-7"/></g>
+      <text x="82" y="67" text-anchor="middle" font-size="17" font-weight="bold" fill="#f0f4ff">Plan &amp; act</text>
+      <text x="82" y="91" text-anchor="middle" font-size="13" fill="#a8b9dc">Agents, LLMs</text>
+      <text x="82" y="108" text-anchor="middle" font-size="13" fill="#a8b9dc">and tools</text>
+    </g>
+    <g transform="translate(615 57)">
+      <rect class="pulse p4" width="164" height="129" rx="13" fill="url(#grad)" stroke="#34486e"/>
+      <g transform="translate(67 15)" stroke="#76e1ee" stroke-width="2" fill="none" stroke-linejoin="round"><path d="M15 1l13 5v9c-2 8-8 11-13 14C10 26 4 23 2 15V6Z"/><path d="M8 14l5 5 9-11"/></g>
+      <text x="82" y="67" text-anchor="middle" font-size="17" font-weight="bold" fill="#f0f4ff">Validate</text>
+      <text x="82" y="91" text-anchor="middle" font-size="13" fill="#a8b9dc">Evaluate results</text>
+      <text x="82" y="108" text-anchor="middle" font-size="13" fill="#a8b9dc">with human review</text>
+    </g>
+    <g transform="translate(812 57)">
+      <rect class="pulse p5" width="164" height="129" rx="13" fill="url(#grad)" stroke="#34486e"/>
+      <g transform="translate(67 15)" stroke="#76e1ee" stroke-width="2" fill="none" stroke-linecap="round"><rect x="3" y="2" width="25" height="27" rx="3"/><path d="M9 9h13M9 15h13M9 21h8"/></g>
+      <text x="82" y="67" text-anchor="middle" font-size="17" font-weight="bold" fill="#f0f4ff">Respond</text>
+      <text x="82" y="91" text-anchor="middle" font-size="13" fill="#a8b9dc">Return grounded</text>
+      <text x="82" y="108" text-anchor="middle" font-size="13" fill="#a8b9dc">output</text>
+    </g>
+    <text x="500" y="213" text-anchor="middle" fill="#8398c0" font-size="13">Retrieval · orchestration · tools · evaluation · human oversight</text>
+  </g>
+</svg>
